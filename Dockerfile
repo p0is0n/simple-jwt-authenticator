@@ -40,7 +40,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     ./cmd/cli
 
 
-FROM alpine:3.24 AS runtime
+FROM alpine:3.25 AS runtime
 
 RUN apk add --no-cache ca-certificates \
     && addgroup -S -g 10001 app \
